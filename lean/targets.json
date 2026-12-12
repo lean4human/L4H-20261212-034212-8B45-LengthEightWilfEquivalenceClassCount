@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-034212-8B45-LengthEightWilfEquivalenceClassCount",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For each nonnegative integer $n$, let $S_n$ be the set of permutations of length $n$. A permutation $\\tau\\in S_n$ contains a pattern $\\pi\\in S_8$ if there are positions $1\\le i_1<\\cdots<i_8\\le n$ such that $\\pi(a)<\\pi(b)$ if and only if $\\tau(i_a)<\\tau(i_b)$ for every $a,b\\in\\{1,\\ldots,8\\}$. Let $\\operatorname{Av}_n(\\pi)$ be the set of permutations in $S_n$ avoiding $\\pi$, so each has no such choice of positions.\n\nTwo patterns $\\pi,\\sigma\\in S_8$ are Wilf-equivalent, written $\\pi\\sim_W\\sigma$, if\n$$|\\operatorname{Av}_n(\\pi)|=|\\operatorname{Av}_n(\\sigma)|\\quad\\text{for every }n\\ge 0.$$\n\nDetermine the exact number $k$ of Wilf-equivalence classes in $S_8$ and prove that count. One certificate is a surjection $c:S_8\\to\\{1,\\ldots,k\\}$ satisfying\n$$c(\\pi)=c(\\sigma)\\quad\\Longleftrightarrow\\quad \\pi\\sim_W\\sigma$$\nfor every $\\pi,\\sigma\\in S_8$. The answer must give the numerical value of $k$.",
+          "title": "Exact number of Wilf-equivalence classes of length-eight permutations",
+          "value": "The exact class count measures how many distinct avoidance-count sequences arise from single classical patterns of length eight."
+        },
+        "zh": {
+          "statement": "对每个非负整数 $n$，记 $S_n$ 为长度为 $n$ 的全体置换。若存在位置 $1\\le i_1<\\cdots<i_8\\le n$，使任意 $a,b\\in\\{1,\\ldots,8\\}$ 都满足 $\\pi(a)<\\pi(b)$ 当且仅当 $\\tau(i_a)<\\tau(i_b)$，则称置换 $\\tau\\in S_n$ 包含模式 $\\pi\\in S_8$。记 $\\operatorname{Av}_n(\\pi)$ 为 $S_n$ 中规避 $\\pi$ 的置换集合，即找不到上述位置的置换所成的集合。\n\n若两个模式 $\\pi,\\sigma\\in S_8$ 满足\n$$|\\operatorname{Av}_n(\\pi)|=|\\operatorname{Av}_n(\\sigma)|\\quad\\text{对每个 }n\\ge 0\\text{ 均成立},$$\n则称它们 Wilf 等价，记为 $\\pi\\sim_W\\sigma$。\n\n确定 $S_8$ 中 Wilf 等价类的确切数目 $k$，并证明该计数。可以通过构造一个满射 $c:S_8\\to\\{1,\\ldots,k\\}$ 来验证计数，使任意 $\\pi,\\sigma\\in S_8$ 都满足\n$$c(\\pi)=c(\\sigma)\\quad\\Longleftrightarrow\\quad \\pi\\sim_W\\sigma.$$\n解答须给出 $k$ 的具体数值。",
+          "title": "长度为八的置换有多少个 Wilf 等价类",
+          "value": "这个确切类数等于长度为八的单个经典模式所产生的不同规避计数序列的数目。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Vincent Vatter"
+        ],
+        "locator": "Section Three, Question Three point One, printed and PDF page ten.",
+        "path": "README.md",
+        "prior_credit": "Vatter records the length-eight counting question. This version credits Herbert S. Wilf with the general classification question, citing Babson and West and Stanley’s account. Its table reports the counts through length seven, the range reached by Stankova and West.",
+        "revision": "45aaf53ca6cb2f490d78ba8aec82e8c6553a4951",
+        "sha256": "eeaaeec3c34ad6d09cb9e834f164f242ee3bffa8634bc25ad1303d03bfa2b4ff"
+      },
+      "state": "preparing",
+      "target_digest": "885c8d1914496d9e4c8c6dbf1f929ded9445a0f55adada6a8fe4a8c523fefa0c"
+    }
+  }
 }
